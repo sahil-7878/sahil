@@ -36,25 +36,22 @@
 ## 🚀 Tech Stack & Skills
 
 ### 🧑‍💻 Frontend Development
-![Frontend](https://skillicons.dev/icons?i=html,css,js,react,nextjs,vue,bootstrap,tailwind,sass,jquery)
+![Frontend](https://skillicons.dev/icons?i=html,css,js,react,,vue,bootstrap,tailwind,jquery)
 
 ### 🛠 Backend Development
-![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,sqlite)
+![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)
 
 ### ⚙️ Programming Languages
 ![Languages](https://skillicons.dev/icons?i=js,py,c,cpp)
 
 ### 🧰 Tools & Platforms
-![Tools](https://skillicons.dev/icons?i=git,github,npm,yarn,postman,vercel,netlify,notion,figma)
-
-### 🧪 Build Tools & Bundlers
-![Build Tools](https://skillicons.dev/icons?i=vite,webpack,babel)
+![Tools](https://skillicons.dev/icons?i=git,github,npm,postman,vercel,netlify,figma)
 
 ### 📝 Code Editors & IDEs
-![Editors](https://skillicons.dev/icons?i=vscode,visualstudio,pycharm)
+![Editors](https://skillicons.dev/icons?i=vscode,visualstudio)
 
 ### 🧠 Databases
-![Databases](https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite)
+![Databases](https://skillicons.dev/icons?i=mongodb,mysql,sqlite)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:232526,100:414345&height=2"/>
@@ -78,25 +75,6 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=2"/>
 </p>
 
-## 🏅 Competitive Programming
-
-<p align="center">
-  <img 
-    src="https://leetcard.jacoblin.cool/anashali01?theme=dark&font=baloo&ext=contest&border=0" 
-    width="420"
-  />
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/anashali01/">
-    <img src="https://img.shields.io/badge/View%20LeetCode-000?style=for-the-badge&logo=leetcode&logoColor=yellow"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:232526,100:414345&height=2"/>
-</p>
-
 ## 🧪 Skill Verification (HackerRank)
 
 <p align="center">
@@ -117,22 +95,6 @@
 
 
 
-## 🗺 Code Activity Map
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=anashali01&theme=tokyo-night&hide_border=true"/>
-</p>
-
-
-<p align="center">
-  ✨ Always learning, building & refining my craft
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,100:203a43&height=2"/>
-</p>
-
-
 ## 📫 Contact Me
 
 <p align="center">
@@ -140,10 +102,6 @@
   <a href="https://linkedin.com/in/yourusername"><img src="https://skillicons.dev/icons?i=linkedin" height="45"/></a>
   <a href="https://instagram.com/yourusername"><img src="https://skillicons.dev/icons?i=instagram" height="45"/></a>
   <a href="https://discord.gg/yourserver"><img src="https://skillicons.dev/icons?i=discord" height="45"/></a>
-  <a href="https://stackoverflow.com/users/yourid"><img src="https://skillicons.dev/icons?i=stackoverflow" height="45"/></a>
-  <a href="https://codepen.io/yourusername"><img src="https://skillicons.dev/icons?i=codepen" height="45"/></a>
-  <a href="https://www.hackerrank.com/yourusername"><img src="https://cdn.iconscout.com/icon/free/png-512/free-hackerrank-logo-icon-svg-download-png-2944922.png" height="45"/></a>
-  <a href="https://leetcode.com/yourusername"><img src="https://cdn.iconscout.com/icon/free/png-512/free-leetcode-logo-icon-svg-download-png-2944960.png" height="45"/></a>
 </p>
 <p align="center">
   <sub>System stable • UI optimized • Ready for scale</sub>
