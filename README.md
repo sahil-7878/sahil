@@ -36,7 +36,7 @@
 ## 🚀 Tech Stack & Skills
 
 ### 🧑‍💻 Frontend Development
-![Frontend](https://skillicons.dev/icons?i=html,css,js,react,,vue,bootstrap,tailwind,jquery)
+![Frontend](https://skillicons.dev/icons?i=html,css,js,react,bootstrap,tailwind,jquery)
 
 ### 🛠 Backend Development
 ![Backend](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)
@@ -53,27 +53,9 @@
 ### 🧠 Databases
 ![Databases](https://skillicons.dev/icons?i=mongodb,mysql,sqlite)
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:232526,100:414345&height=2"/>
-</p>
 
-## 📊 Developer Activity
 
-<p align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app?user=anashali01&theme=tokyonight&hide_border=true" height="170"/>
-</p>
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anashali01&theme=tokyonight"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anashali01&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=2"/>
-</p>
 
 ## 🧪 Skill Verification (HackerRank)
 
@@ -98,10 +80,10 @@
 ## 📫 Contact Me
 
 <p align="center">
-  <a href="mailto:yourname@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45"/></a>
-  <a href="https://linkedin.com/in/yourusername"><img src="https://skillicons.dev/icons?i=linkedin" height="45"/></a>
-  <a href="https://instagram.com/yourusername"><img src="https://skillicons.dev/icons?i=instagram" height="45"/></a>
-  <a href="https://discord.gg/yourserver"><img src="https://skillicons.dev/icons?i=discord" height="45"/></a>
+  <a href="mailto:mrsahil7878@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="45"/></a>
+  <a href="https://www.linkedin.com/in/sahil-nerpagar-bb9a5024a/"><img src="https://skillicons.dev/icons?i=linkedin" height="45"/></a>
+  <a href="https://www.instagram.com/mr_saahil.15/"><img src="https://skillicons.dev/icons?i=instagram" height="45"/></a>
+
 </p>
 <p align="center">
   <sub>System stable • UI optimized • Ready for scale</sub>
